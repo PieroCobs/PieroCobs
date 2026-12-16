@@ -5,8 +5,6 @@
 
 10+ years of frontend web engineering, 5+ years shipping cross-platform mobile applications (React Native & Flutter), and 3 years of production React Native and TypeScript depth—focused on offline-first reliability, native build pipelines, mobile security, and payment integrity.
 
-> Most of my production mobile and enterprise code lives in private repositories. Detailed architecture notes and case studies are published at **[theluminary.vercel.app](https://theluminary.vercel.app)**.
-
 ---
 
 ### Selected Production Systems
